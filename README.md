@@ -1,7 +1,7 @@
 # Data Profiler
 
-Understand any dataset in seconds.  
-**App:**[https://profiler.aibihub.app/](https://profiler.aibihub.app/)
+Understand any dataset in seconds.
+**App:** [https://profiler.aibihub.app](https://profiler.aibihub.app)
 **Publisher:** AI BI Hub
 
 <img width="1920" height="973" alt="Data Profiler" src="https://github.com/user-attachments/assets/0d608973-7bd5-498d-a026-8b3f9b6f0a5b" />
